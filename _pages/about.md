@@ -94,9 +94,9 @@ I served as the committee member of CCF Doctoral Dissertation Incentive Program,
 - 🔥 ASPA: Auto-parallelizing Performance Trace Analysis with Trait-driven Compilation (**EuroSys**) 2026.
 - 🔥 [SparseFold: Index-Based Block Sparse Attention for Training-Free AlphaFold 3 Acceleration](https://www.computer.org/csdl/proceedings-article/cluster/2026/309300a425/2kI8RW3aVOw) (**CLUSTER**) 2026.
 - 🔥 [Diagnosing Pipeline Inefficiencies in Large-Scale LLM Training on GPU Clusters](https://ieeexplore.ieee.org/abstract/document/11728366) (**CLUSTER**) 2026.
-- 🔥 Efficient Serving for Agentic LLM Workflows via Micro-Task-Level Parallelism (**SC**) 2026.
-- 🔥 Format-Driven Automatic Pipeline Construction and Load Balancing for SpMM on GPUs (**SC**, **<font color="red">Best Paper Nominee</font>**) 2026.
-- 🔥 Towards High-Performance Sparse Graph Attention on Dense Tensor Core Units (**SC**) 2026.
+- 🔥 [Efficient Serving for Agentic LLM Workflows via Micro-Task-Level Parallelism](https://www.computer.org/csdl/proceedings-article/sc/2026/478900b071/2lkuAa9SEMw) (**SC**) 2026.
+- 🔥 [Format-Driven Automatic Pipeline Construction and Load Balancing for SpMM on GPUs](https://www.computer.org/csdl/proceedings-article/sc/2026/478900a198/2lkuznnZS7e) (**SC**, **<font color="red">Best Paper Nominee</font>**) 2026.
+- 🔥 [Towards High-Performance Sparse Graph Attention on Dense Tensor Core Units](https://www.computer.org/csdl/proceedings-article/sc/2026/478900c247/2lkuB2Lopa0) (**SC**) 2026.
 - 🔥 [Spatio-Temporal Evolving Anomaly Detection Tool for Large-Scale Heterogeneous Programs Analysis](https://www.computer.org/csdl/journal/td/2026/10/11602644/2hZ83Uo38ju) (**TPDS**) 2026.
 - 🔥 [MatrixFold: Unleashing Manycore CPUs with Outer-Product Units for Mixed-Precision AlphaFold Inference](https://link.springer.com/chapter/10.1007/978-3-032-35251-4_29) (**Euro-Par**) 2026.
 - 🔥 [SPADE: An Input-Adaptive Sparse Attention Engine for Fast Video Diffusion Models Inference](https://63dac.conference-program.com/presentation/?id=RESEARCH680&sess=sess145) (**DAC**) 2026.
