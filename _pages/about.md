@@ -91,7 +91,7 @@ I served as the committee member of CCF Doctoral Dissertation Incentive Program,
 # 📝 Selected Publications
 - 🔥 Exploring Performance Inefficiencies via Container Instrumentation for Java (**CGO**) 2027.
 - 🔥 Exploiting Temporal Heterogeneity in Distributed Temporal Graph Network Training (**PPoPP**) 2027.
-- 🔥 ASPA: Auto-parallelizing Performance Trace Analysis with Trait-driven Compilation (**EuroSys**) 2026.
+- 🔥 ASPA: Auto-parallelizing Performance Trace Analysis with Trait-driven Compilation (**EuroSys**) 2027.
 - 🔥 [SparseFold: Index-Based Block Sparse Attention for Training-Free AlphaFold 3 Acceleration](https://www.computer.org/csdl/proceedings-article/cluster/2026/309300a425/2kI8RW3aVOw) (**CLUSTER**) 2026.
 - 🔥 [Diagnosing Pipeline Inefficiencies in Large-Scale LLM Training on GPU Clusters](https://ieeexplore.ieee.org/abstract/document/11728366) (**CLUSTER**) 2026.
 - 🔥 [Efficient Serving for Agentic LLM Workflows via Micro-Task-Level Parallelism](https://www.computer.org/csdl/proceedings-article/sc/2026/478900b071/2lkuAa9SEMw) (**SC**) 2026.
