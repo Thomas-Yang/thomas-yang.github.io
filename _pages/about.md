@@ -29,6 +29,7 @@ I served as the committee member of CCF Doctoral Dissertation Incentive Program,
 -->
 
 # 🔥 News
+- 🔥 **November 2026:** One paper (RLHFerrari) is accepted to **TPDS**. Congratulations to Siqi Wang.
 - 🔥 **November 2026:** One paper (CINST) is accepted to **CGO**. Congratulations to Kelun Lei and Shaokang Du.
 - 🔥 **October 2026:** One paper (TIDE) is accepted to **PPoPP**. Congratulations to Yiqing Wang.
 - 🔥 **September 2026:** One paper (ASPA) is accepted to **EuroSys**. Congratulations to Xin You and Zhibo Xuan.
@@ -89,6 +90,7 @@ I served as the committee member of CCF Doctoral Dissertation Incentive Program,
 -->
 
 # 📝 Selected Publications
+- 🔥 Optimizing RLHF Training Through Adaptive Speculative Decoding and Sample Reallocation (**TPDS**) 2027.
 - 🔥 Exploring Performance Inefficiencies via Container Instrumentation for Java (**CGO**) 2027.
 - 🔥 Exploiting Temporal Heterogeneity in Distributed Temporal Graph Network Training (**PPoPP**) 2027.
 - 🔥 ASPA: Auto-parallelizing Performance Trace Analysis with Trait-driven Compilation (**EuroSys**) 2027.
