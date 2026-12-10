@@ -90,7 +90,7 @@ I served as the committee member of CCF Doctoral Dissertation Incentive Program,
 -->
 
 # 📝 Selected Publications
-- 🔥 Optimizing RLHF Training Through Adaptive Speculative Decoding and Sample Reallocation (**TPDS**) 2027.
+- 🔥 [Optimizing RLHF Training Through Adaptive Speculative Decoding and Sample Reallocation](https://ieeexplore.ieee.org/document/11830292/) (**TPDS**) 2027.
 - 🔥 Exploring Performance Inefficiencies via Container Instrumentation for Java (**CGO**) 2027.
 - 🔥 Exploiting Temporal Heterogeneity in Distributed Temporal Graph Network Training (**PPoPP**) 2027.
 - 🔥 ASPA: Auto-parallelizing Performance Trace Analysis with Trait-driven Compilation (**EuroSys**) 2027.
