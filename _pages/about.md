@@ -29,6 +29,7 @@ I served as the committee member of CCF Doctoral Dissertation Incentive Program,
 -->
 
 # 🔥 News
+- 🔥 **November 2026:** One paper (SpecFit) is accepted to **ICLR**. Congratulations to Hongliang Cao.
 - 🔥 **November 2026:** One paper (RLHFerrari) is accepted to **TPDS**. Congratulations to Siqi Wang.
 - 🔥 **November 2026:** One paper (CINST) is accepted to **CGO**. Congratulations to Kelun Lei and Shaokang Du.
 - 🔥 **October 2026:** One paper (TIDE) is accepted to **PPoPP**. Congratulations to Yiqing Wang.
@@ -90,6 +91,7 @@ I served as the committee member of CCF Doctoral Dissertation Incentive Program,
 -->
 
 # 📝 Selected Publications
+- 🔥 Not All Draft Tokens Cost the Same in Offloaded MoE Inference (**ICLR**) 2027.
 - 🔥 [Optimizing RLHF Training Through Adaptive Speculative Decoding and Sample Reallocation](https://ieeexplore.ieee.org/document/11830292/) (**TPDS**) 2027.
 - 🔥 Exploring Performance Inefficiencies via Container Instrumentation for Java (**CGO**) 2027.
 - 🔥 Exploiting Temporal Heterogeneity in Distributed Temporal Graph Network Training (**PPoPP**) 2027.
