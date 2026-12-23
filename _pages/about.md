@@ -29,6 +29,7 @@ I served as the committee member of CCF Doctoral Dissertation Incentive Program,
 -->
 
 # 🔥 News
+- 🔥 **December 2026:** Two papers (QuAtten and STRIDE) are accepted to **ASPLOS**. Congratulations to Kejie Ma and Yiqing Wang.
 - 🔥 **December 2026:** One paper (T-Broker) is accepted to **TC**. Congratulations to Siqi Wang.
 - 🔥 **December 2026:** One paper (SpecFit) is accepted to **ICLR**. Congratulations to Hongliang Cao.
 - 🔥 **November 2026:** One paper (RLHFerrari) is accepted to **TPDS**. Congratulations to Siqi Wang.
@@ -92,9 +93,11 @@ I served as the committee member of CCF Doctoral Dissertation Incentive Program,
 -->
 
 # 📝 Selected Publications
+- 🔥 QuAtten: Semantics-Guided Unified Compilation of Online Quantization and Attention (**ASPLOS**) 2027.
+- 🔥 STRIDE: Decoupling Training Dependencies from GPU Execution in Temporal Graph Networks (**ASPLOS**) 2027.
 - 🔥 T-Broker: Accelerating Concurrent Training with Dynamic Re-computation and Interference Awareness (**TC**) 2026.
 - 🔥 Not All Draft Tokens Cost the Same in Offloaded MoE Inference (**ICLR**) 2027.
-- 🔥 [Optimizing RLHF Training Through Adaptive Speculative Decoding and Sample Reallocation](https://ieeexplore.ieee.org/document/11830292/) (**TPDS**) 2027.
+- 🔥 [Optimizing RLHF Training Through Adaptive Speculative Decoding and Sample Reallocation](https://ieeexplore.ieee.org/document/11830292/) (**TPDS**) 2026.
 - 🔥 Exploring Performance Inefficiencies via Container Instrumentation for Java (**CGO**) 2027.
 - 🔥 Exploiting Temporal Heterogeneity in Distributed Temporal Graph Network Training (**PPoPP**) 2027.
 - 🔥 ASPA: Auto-parallelizing Performance Trace Analysis with Trait-driven Compilation (**EuroSys**) 2027.
