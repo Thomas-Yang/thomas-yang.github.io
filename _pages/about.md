@@ -95,7 +95,7 @@ I served as the committee member of CCF Doctoral Dissertation Incentive Program,
 # 📝 Selected Publications
 - 🔥 QuAtten: Semantics-Guided Unified Compilation of Online Quantization and Attention (**ASPLOS**) 2027.
 - 🔥 STRIDE: Decoupling Training Dependencies from GPU Execution in Temporal Graph Networks (**ASPLOS**) 2027.
-- 🔥 T-Broker: Accelerating Concurrent Training with Dynamic Re-computation and Interference Awareness (**TC**) 2026.
+- 🔥 [T-Broker: Accelerating Concurrent Training with Dynamic Re-computation and Interference Awareness](https://ieeexplore.ieee.org/document/11860541) (**TC**) 2026.
 - 🔥 Not All Draft Tokens Cost the Same in Offloaded MoE Inference (**ICLR**) 2027.
 - 🔥 [Optimizing RLHF Training Through Adaptive Speculative Decoding and Sample Reallocation](https://ieeexplore.ieee.org/document/11830292/) (**TPDS**) 2026.
 - 🔥 Exploring Performance Inefficiencies via Container Instrumentation for Java (**CGO**) 2027.
